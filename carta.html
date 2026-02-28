@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Carta 💌</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #ffb6d9;
+    font-family: "Comic Sans MS", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .notepad {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    line-height: 1.6;
+  }
+
+  .notepad h3 {
+    margin-bottom: 0;
+  }
+
+  .back-btn {
+    margin-top: 15px;
+    background: #ffb6d9;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+  }
+
+  .back-btn:hover {
+    transform: translateY(-2px);
+    background: #ffa3cf;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="notepad">
+  <h3>📅 28 febrero 2026</h3>
+  <h4>💌 Mi Querido Charolito</h4>
+
+  <p>
+    Quiero que sepas lo feliz que soy por tenerte en mi vida.
+    Deseo con todo mi corazón que este día sea tan especial como tú eres para mí.
+  </p>
+
+  <p>
+    Espero que en todo tiempo seas muy feliz, que todos y cada uno de tus sueños y deseos se cumplan, en el nombre del Señor. Te mando un enorme abrazo y un beso gigante. Eres maravilloso, un chico admirable y estoy muy orgullosa de
+  </p>
+
+  <p>
+    Te amo profundamente. ♡
+  </p>
+
+  <button class="back-btn" onclick="volver()"> Volver </button>
+  <button class="back-btn" onclick="irAOtro()"> Siguiente </button>
+</div>
+
+<script>
+  function volver() {
+    window.location.href = "index.html";
+
+  }
+
+  function irAOtro() {
+    window.location.href = "birthday.html";
+  }
+</script>
+
+</body>
+</html>
